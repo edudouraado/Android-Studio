@@ -15,11 +15,11 @@ class MainActivity : AppCompatActivity() {
 
         // 2. Cria a lista de dados
         val lista = listOf(
-            ItemDados("Produto Vencido - Loja 01"),
-            ItemDados("Auditoria de Estoque"),
-            ItemDados("Estudo de Direito Civil"),
-            ItemDados("Treino Python"),
-            ItemDados("Flamengo x Alguém")
+            ItemDados("Vencimento Próximo: Dipirona"),
+            ItemDados("Vencimento Próximo: Protetor Solar"),
+            ItemDados("Auditoria Setor A"),
+            ItemDados("Transferência Loja Centro"),
+            ItemDados("Divergência de Estoque: Perfumaria")
         )
 
         // 3. Configura o Layout (Lista vertical)
