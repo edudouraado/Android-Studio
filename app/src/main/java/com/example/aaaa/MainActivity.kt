@@ -13,19 +13,19 @@ class MainActivity : AppCompatActivity() {
         // 1. Acha o RecyclerView pelo ID correto do seu XML (rv_itens)
         val rv = findViewById<RecyclerView>(R.id.rv_itens)
 
-        // 2. Cria a lista de dados
-        val lista = listOf(
-            ItemDados("Vencimento Próximo: Dipirona"),
-            ItemDados("Vencimento Próximo: Protetor Solar"),
-            ItemDados("Auditoria Setor A"),
-            ItemDados("Transferência Loja Centro"),
-            ItemDados("Divergência de Estoque: Perfumaria")
-        )
+        // Cria uma lista de "Item 1" até "Item 100"
+        val listaDinamica = mutableListOf<ItemDados>()
+        for (i in 1..100) {
+            listaDinamica.add(ItemDados("Produto de Farmácia nº $i"))
+        }
+
+// Passa essa lista gigante para o adapter
+        rv.adapter = MeuAdapter(listaDinamica)
 
         // 3. Configura o Layout (Lista vertical)
         rv.layoutManager = LinearLayoutManager(this)
 
         // 4. Conecta o Adapter com a lista
-        rv.adapter = MeuAdapter(lista)
+        rv.adapter = MeuAdapter(listaDinamica)
     }
 }

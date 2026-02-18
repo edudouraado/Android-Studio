@@ -24,6 +24,7 @@ class MeuAdapter(private val lista: List<ItemDados>) : RecyclerView.Adapter<MeuA
     // 3. onBindViewHolder: É onde a mágica acontece.
     // Ele liga os dados da sua lista à posição correta na tela.
     override fun onBindViewHolder(holder: MeuViewHolder, position: Int) {
+        println("DEBUG: Reciclando/Vinculando a posição $position")
         val itemAtual = lista[position]
         holder.campoTexto.text = itemAtual.nome
 
